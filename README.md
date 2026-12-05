@@ -25,6 +25,8 @@ James Gleick《Genius》等 40+ 一手来源深度调研，<br>
 
 </div>
 
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/feynman-skill/?utm_source=github&utm_medium=readme&utm_campaign=feynman-skill) ｜ [English Guide →](https://www.huasheng.ai/en/skills/feynman-skill/?utm_source=github&utm_medium=readme&utm_campaign=feynman-skill)
+
 ---
 
 ## 效果示例
